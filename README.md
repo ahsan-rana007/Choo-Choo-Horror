@@ -1,5 +1,7 @@
 # Choo Choo Horror
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Choo-Choo-Horror/)**
+
 A first-person horror game built in Unity, set in an abandoned hospital stalked by a spider-train monster. Explore dark wards and a morgue, solve item-based puzzles and avoid the enemy to escape.
 
 ## Gameplay / Features
